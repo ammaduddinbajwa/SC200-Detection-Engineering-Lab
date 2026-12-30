@@ -6,7 +6,7 @@ repeatable tests, while preventing a pattern match from becoming a malicious ver
 **Flow:** normalised synthetic process event → pySigma-parsed rule conditions →
 offline string/boolean evaluator → match → Python asset/IP enrichment → analyst review.
 
-**What is implemented?** Five original Sigma rules, 30 independent labelled cases,
+**What is implemented?** Five original Sigma rules and five equivalent KQL hunts, 30 independent labelled cases,
 local evaluation, error-handled enrichment and investigation notes. No SIEM tenant
 or endpoint action is needed to reproduce the local evidence.
 
@@ -38,3 +38,5 @@ suppressions and event-identifier/deduplication errors.
 **Personal contribution:** review and run the code, modify fixtures, explain rules,
 and perform your own tuning before claiming personal execution. This is a practical
 study artefact, not a certification credential or production-employment history.
+
+**KQL evidence:** 28 local tests pass, and a restricted offline predicate evaluator matches all 150 expected query/event outcomes. Five datatable test scripts are ready for a KQL editor. No Kusto compilation or tenant execution is claimed. KQL uses DeviceProcessEvents FileName and ProcessCommandLine; Sigma uses normalised Image and CommandLine.

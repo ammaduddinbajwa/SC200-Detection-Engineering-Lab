@@ -2,9 +2,11 @@
 
 ## Scope
 
-This lab is in Sigma, as permitted by the project brief. It is not a native KQL
-rule pack, scheduled Sentinel analytics configuration, Logic Apps playbook or live
-Defender custom detection. Those platform features remain future validation work.
+This lab now includes Sigma rules and five native KQL hunting queries for
+DeviceProcessEvents. See [the KQL guide](../kql/README.md) and its standalone
+synthetic test scripts. It does not include scheduled Sentinel analytics
+configuration, Logic Apps playbooks or deployed Defender custom detections. Live
+KQL engine and tenant validation remain future work.
 No Azure resources are created by this repository.
 
 ## Telemetry and field mapping
@@ -33,8 +35,8 @@ these Sysmon-style events cannot simply be pasted into that table.
 ## Tenant validation milestones (not completed here)
 
 1. Confirm required sensors, permissions, licences, connector health and command-line fields.
-2. Pick an official Sigma Microsoft backend and a processing pipeline matching your exact log source.
-3. Inspect the generated KQL. Confirm paths, case-insensitivity, token/substring behaviour, timestamps and null handling.
+2. For DeviceProcessEvents, review the provided KQL pack. For other sources, select an appropriate Sigma backend/processing pipeline or write a separate field mapping.
+3. Inspect the provided or translated KQL. Confirm paths, case-insensitivity, token/substring behaviour, timestamps and null handling.
 4. Replay harmless synthetic events or use approved historical data; compare exact expected matches against query outputs.
 5. For a live scheduled/custom rule, configure time window, cadence, entities, event identifiers, severity and deduplication required by that platform.
 6. Baseline alert volume and document legitimate matches before enabling automated response.

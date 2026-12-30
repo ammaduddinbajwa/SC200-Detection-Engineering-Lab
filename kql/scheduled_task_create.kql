@@ -1,0 +1,19 @@
+// Scheduled Task Creation With Explicit Action
+// Experimental hunting query for Microsoft Defender XDR DeviceProcessEvents.
+// ATT&CK: T1053.005 - https://attack.mitre.org/techniques/T1053/005/
+// False-positive context: Backup, installation and maintenance jobs. Keep broad matches for analyst review.
+// Coverage limit: Misses task creation through COM/API/PowerShell and XML import without /tr. Does not prove persistence intent.
+// Uses case-insensitive executable equality and substring matching, not term matching.
+// Requires Defender for Endpoint process telemetry; verify ActionType in your tenant.
+// No automated response or completed tenant validation is claimed.
+let lookback = 1d;
+DeviceProcessEvents
+| where Timestamp >= ago(lookback)
+| where ActionType == "ProcessCreated"
+| where FileName =~ "schtasks.exe"
+| where ProcessCommandLine contains " /create " and ProcessCommandLine contains " /tr "
+| extend DetectionName = "Scheduled Task Creation With Explicit Action", AttackTechnique = "T1053.005", Severity = "Low"
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+          FileName, FolderPath, ProcessId, ProcessCommandLine,
+          InitiatingProcessFileName, InitiatingProcessCommandLine,
+          DetectionName, AttackTechnique, Severity

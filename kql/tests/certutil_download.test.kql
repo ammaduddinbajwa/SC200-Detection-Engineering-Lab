@@ -1,0 +1,50 @@
+// Synthetic test data only. No telemetry ingestion or commands are executed.
+// Run the whole script in a KQL-capable editor. Expect 30 rows, all Passed=true.
+// Results have NOT been executed in a Microsoft tenant in this repository.
+let TestClock = datetime(2026-12-30T12:00:00Z);
+let TestData = datatable(CaseId:string, Timestamp:datetime, ActionType:string, FileName:string, ProcessCommandLine:string, Expected:bool, KnownBenign:bool)
+[
+    "powershell_encoded-1", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "powershell.exe", "powershell.exe -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAiAEwAQQBCACIA", false, false,
+    "powershell_encoded-2", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "POWERSHELL.EXE", "PoWeRsHeLl.ExE -ENC QQBBAEEA", false, false,
+    "powershell_encoded-3", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "powershell.exe", "powershell.exe -File inventory.ps1", false, false,
+    "powershell_encoded-4", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "not-the-target.exe", "powershell.exe -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAiAEwAQQBCACIA", false, false,
+    "powershell_encoded-5", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "powershell.exe", "", false, false,
+    "powershell_encoded-6", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "powershell.exe", "powershell.exe -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAiAEwAQQBCACIA", false, true,
+    "certutil_download-1", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "certutil.exe", "certutil.exe -urlcache -split -f https://download.example.invalid/lab.txt C:\\Lab\\lab.txt", true, false,
+    "certutil_download-2", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "CERTUTIL.EXE", "CERTUTIL.EXE -URLCACHE -F HTTP://download.example.invalid/lab.txt C:\\Lab\\lab.txt", true, false,
+    "certutil_download-3", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "certutil.exe", "certutil.exe -hashfile C:\\Lab\\lab.txt SHA256", false, false,
+    "certutil_download-4", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "not-the-target.exe", "certutil.exe -urlcache -split -f https://download.example.invalid/lab.txt C:\\Lab\\lab.txt", false, false,
+    "certutil_download-5", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "certutil.exe", "", false, false,
+    "certutil_download-6", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "certutil.exe", "certutil.exe -urlcache -f https://pki.example.invalid/root.crt C:\\Lab\\root.crt", true, true,
+    "scheduled_task_create-1", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "schtasks.exe", "schtasks.exe /Create /TN LabTask /TR C:\\Lab\\sample.exe /SC DAILY", false, false,
+    "scheduled_task_create-2", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "SCHTASKS.EXE", "SCHTASKS.EXE /CREATE /TN LabTask2 /TR C:\\Lab\\sample.exe /SC DAILY", false, false,
+    "scheduled_task_create-3", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "schtasks.exe", "schtasks.exe /Query /TN LabTask", false, false,
+    "scheduled_task_create-4", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "not-the-target.exe", "schtasks.exe /Create /TN LabTask /TR C:\\Lab\\sample.exe /SC DAILY", false, false,
+    "scheduled_task_create-5", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "schtasks.exe", "", false, false,
+    "scheduled_task_create-6", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "schtasks.exe", "schtasks.exe /Create /TN ApprovedBackup /TR C:\\Approved\\backup.exe /SC DAILY", false, true,
+    "shadow_copy_delete-1", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "vssadmin.exe", "vssadmin.exe delete shadows /all /quiet", false, false,
+    "shadow_copy_delete-2", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "VSSADMIN.EXE", "VSSADMIN.EXE DELETE SHADOWS /for=C: /oldest", false, false,
+    "shadow_copy_delete-3", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "vssadmin.exe", "vssadmin.exe list shadows", false, false,
+    "shadow_copy_delete-4", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "not-the-target.exe", "vssadmin.exe delete shadows /all /quiet", false, false,
+    "shadow_copy_delete-5", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "vssadmin.exe", "", false, false,
+    "shadow_copy_delete-6", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "vssadmin.exe", "vssadmin.exe delete shadows /for=C: /oldest", false, true,
+    "comsvcs_minidump-1", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "rundll32.exe", "rundll32.exe C:\\Windows\\System32\\comsvcs.dll, MiniDump 4242 C:\\Lab\\test.dmp full", false, false,
+    "comsvcs_minidump-2", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "RUNDLL32.EXE", "RUNDLL32.EXE C:\\Windows\\System32\\COMSVCS.DLL, MINIDUMP 4343 C:\\Lab\\test.dmp full", false, false,
+    "comsvcs_minidump-3", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "rundll32.exe", "rundll32.exe shell32.dll,Control_RunDLL", false, false,
+    "comsvcs_minidump-4", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "not-the-target.exe", "rundll32.exe C:\\Windows\\System32\\comsvcs.dll, MiniDump 4242 C:\\Lab\\test.dmp full", false, false,
+    "comsvcs_minidump-5", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "rundll32.exe", "", false, false,
+    "comsvcs_minidump-6", datetime(2026-12-30T12:00:00Z), "ProcessCreated", "rundll32.exe", "rundll32.exe C:\\Windows\\System32\\comsvcs.dll, MiniDump 4545 C:\\Lab\\diagnostic.dmp full", false, true
+];
+let Matched = TestData
+| where Timestamp >= TestClock - 1d
+| where ActionType == "ProcessCreated"
+| where FileName =~ "certutil.exe"
+| where ProcessCommandLine contains " -urlcache " and ProcessCommandLine contains "http"
+| distinct CaseId
+| extend Actual = true;
+TestData
+| join kind=leftouter Matched on CaseId
+| extend Actual = coalesce(Actual, false)
+| extend Passed = Actual == Expected
+| project CaseId, Expected, Actual, Passed, KnownBenign
+| order by CaseId asc

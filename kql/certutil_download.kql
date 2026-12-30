@@ -1,0 +1,19 @@
+// Certutil URL Cache Download
+// Experimental hunting query for Microsoft Defender XDR DeviceProcessEvents.
+// ATT&CK: T1105 - https://attack.mitre.org/techniques/T1105/
+// False-positive context: Approved PKI certificate retrieval or certificate troubleshooting. Verify URL and file provenance.
+// Coverage limit: A process event does not establish transfer success. HTTP substring is broad; other tools and options are not covered.
+// Uses case-insensitive executable equality and substring matching, not term matching.
+// Requires Defender for Endpoint process telemetry; verify ActionType in your tenant.
+// No automated response or completed tenant validation is claimed.
+let lookback = 1d;
+DeviceProcessEvents
+| where Timestamp >= ago(lookback)
+| where ActionType == "ProcessCreated"
+| where FileName =~ "certutil.exe"
+| where ProcessCommandLine contains " -urlcache " and ProcessCommandLine contains "http"
+| extend DetectionName = "Certutil URL Cache Download", AttackTechnique = "T1105", Severity = "Medium"
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+          FileName, FolderPath, ProcessId, ProcessCommandLine,
+          InitiatingProcessFileName, InitiatingProcessCommandLine,
+          DetectionName, AttackTechnique, Severity

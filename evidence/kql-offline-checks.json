@@ -1,0 +1,1061 @@
+{
+  "scope": "Offline KQL predicate-subset equivalence only; NOT Kusto compilation or tenant execution",
+  "queries": 5,
+  "fixture_cases": 30,
+  "comparisons": 150,
+  "passed": 150,
+  "failed": 0,
+  "live_kql_execution": "not_run",
+  "results": [
+    {
+      "query": "certutil_download.kql",
+      "case_id": "powershell_encoded-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "powershell_encoded-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "powershell_encoded-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "powershell_encoded-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "powershell_encoded-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "powershell_encoded-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "certutil_download-1",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "certutil_download-2",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "certutil_download-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "certutil_download-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "certutil_download-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "certutil_download-6",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "scheduled_task_create-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "scheduled_task_create-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "scheduled_task_create-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "scheduled_task_create-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "scheduled_task_create-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "scheduled_task_create-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "shadow_copy_delete-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "shadow_copy_delete-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "shadow_copy_delete-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "shadow_copy_delete-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "shadow_copy_delete-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "shadow_copy_delete-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "comsvcs_minidump-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "comsvcs_minidump-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "comsvcs_minidump-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "comsvcs_minidump-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "comsvcs_minidump-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "certutil_download.kql",
+      "case_id": "comsvcs_minidump-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "powershell_encoded-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "powershell_encoded-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "powershell_encoded-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "powershell_encoded-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "powershell_encoded-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "powershell_encoded-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "certutil_download-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "certutil_download-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "certutil_download-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "certutil_download-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "certutil_download-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "certutil_download-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "scheduled_task_create-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "scheduled_task_create-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "scheduled_task_create-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "scheduled_task_create-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "scheduled_task_create-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "scheduled_task_create-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "shadow_copy_delete-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "shadow_copy_delete-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "shadow_copy_delete-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "shadow_copy_delete-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "shadow_copy_delete-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "shadow_copy_delete-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "comsvcs_minidump-1",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "comsvcs_minidump-2",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "comsvcs_minidump-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "comsvcs_minidump-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "comsvcs_minidump-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "comsvcs_minidump.kql",
+      "case_id": "comsvcs_minidump-6",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "powershell_encoded-1",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "powershell_encoded-2",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "powershell_encoded-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "powershell_encoded-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "powershell_encoded-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "powershell_encoded-6",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "certutil_download-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "certutil_download-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "certutil_download-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "certutil_download-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "certutil_download-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "certutil_download-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "scheduled_task_create-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "scheduled_task_create-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "scheduled_task_create-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "scheduled_task_create-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "scheduled_task_create-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "scheduled_task_create-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "shadow_copy_delete-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "shadow_copy_delete-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "shadow_copy_delete-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "shadow_copy_delete-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "shadow_copy_delete-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "shadow_copy_delete-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "comsvcs_minidump-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "comsvcs_minidump-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "comsvcs_minidump-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "comsvcs_minidump-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "comsvcs_minidump-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "powershell_encoded.kql",
+      "case_id": "comsvcs_minidump-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "powershell_encoded-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "powershell_encoded-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "powershell_encoded-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "powershell_encoded-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "powershell_encoded-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "powershell_encoded-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "certutil_download-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "certutil_download-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "certutil_download-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "certutil_download-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "certutil_download-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "certutil_download-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "scheduled_task_create-1",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "scheduled_task_create-2",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "scheduled_task_create-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "scheduled_task_create-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "scheduled_task_create-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "scheduled_task_create-6",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "shadow_copy_delete-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "shadow_copy_delete-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "shadow_copy_delete-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "shadow_copy_delete-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "shadow_copy_delete-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "shadow_copy_delete-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "comsvcs_minidump-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "comsvcs_minidump-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "comsvcs_minidump-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "comsvcs_minidump-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "comsvcs_minidump-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "scheduled_task_create.kql",
+      "case_id": "comsvcs_minidump-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "powershell_encoded-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "powershell_encoded-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "powershell_encoded-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "powershell_encoded-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "powershell_encoded-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "powershell_encoded-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "certutil_download-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "certutil_download-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "certutil_download-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "certutil_download-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "certutil_download-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "certutil_download-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "scheduled_task_create-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "scheduled_task_create-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "scheduled_task_create-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "scheduled_task_create-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "scheduled_task_create-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "scheduled_task_create-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "shadow_copy_delete-1",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "shadow_copy_delete-2",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "shadow_copy_delete-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "shadow_copy_delete-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "shadow_copy_delete-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "shadow_copy_delete-6",
+      "expected": true,
+      "local_predicate_match": true,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "comsvcs_minidump-1",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "comsvcs_minidump-2",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "comsvcs_minidump-3",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "comsvcs_minidump-4",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "comsvcs_minidump-5",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    },
+    {
+      "query": "shadow_copy_delete.kql",
+      "case_id": "comsvcs_minidump-6",
+      "expected": false,
+      "local_predicate_match": false,
+      "passed": true
+    }
+  ]
+}

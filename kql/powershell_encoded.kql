@@ -1,0 +1,19 @@
+// PowerShell Encoded Command Switch
+// Experimental hunting query for Microsoft Defender XDR DeviceProcessEvents.
+// ATT&CK: T1059.001 - https://attack.mitre.org/techniques/T1059/001/
+// False-positive context: Endpoint-management and approved administrative scripts. Encoding is not proof of maliciousness.
+// Coverage limit: Selected switches only; misses other abbreviations, unusual whitespace, renamed binaries and in-process PowerShell.
+// Uses case-insensitive executable equality and substring matching, not term matching.
+// Requires Defender for Endpoint process telemetry; verify ActionType in your tenant.
+// No automated response or completed tenant validation is claimed.
+let lookback = 1d;
+DeviceProcessEvents
+| where Timestamp >= ago(lookback)
+| where ActionType == "ProcessCreated"
+| where FileName in~ ("powershell.exe", "pwsh.exe")
+| where (ProcessCommandLine contains " -encodedcommand " or ProcessCommandLine contains " -enc " or ProcessCommandLine contains " -e ")
+| extend DetectionName = "PowerShell Encoded Command Switch", AttackTechnique = "T1059.001", Severity = "Medium"
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+          FileName, FolderPath, ProcessId, ProcessCommandLine,
+          InitiatingProcessFileName, InitiatingProcessCommandLine,
+          DetectionName, AttackTechnique, Severity

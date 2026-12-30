@@ -2,7 +2,7 @@
 
 Ammad Ud Din Bajwa · Independent security operations portfolio lab
 
-Five original Windows process-creation **Sigma detections**, MITRE ATT&CK mappings,
+Five original Windows process-creation **Sigma detections with five KQL equivalents**, MITRE ATT&CK mappings,
 synthetic test events, analyst triage notes, and a small offline Python enrichment tool.
 Built to practise detection engineering, investigation and automation concepts relevant
 to SC-200 study. This is a standalone portfolio project.
@@ -53,6 +53,20 @@ command-line strings from event data. `cases.jsonl` contains expected labels for
 regression tests; `events.jsonl` contains just events for the detection CLI. Labels
 and benign-context annotations are **not passed to the detection engine**.
 
+## KQL versions
+
+The [KQL query pack](kql/README.md) contains five equivalent Defender XDR
+`DeviceProcessEvents` hunts, one for each Sigma rule, with ATT&CK/false-positive
+comments and five self-contained synthetic `datatable` test scripts. The local
+predicate checker passes all 150 fixture comparisons. **No Kusto compiler or live
+Microsoft tenant execution has been performed.** These are the same five behaviours
+in two formats, not ten unique detections.
+
+```bash
+python scripts/build_kql_tests.py
+python scripts/check_kql.py --write-evidence
+```
+
 ## Recorded results
 
 - 5 rules successfully parsed with pySigma.
@@ -87,7 +101,7 @@ IPs are reserved documentation addresses; watchlist hits are labelled fixture-on
 4. Capture actual query results and measured changes before claiming live platform validation.
 
 **Suggested portfolio description:** “SC-200-aligned practical study lab covering
-five ATT&CK-mapped Sigma detections, synthetic regression cases, false-positive
+five ATT&CK-mapped detections in Sigma and KQL, synthetic regression cases, false-positive
 analysis and Python alert enrichment.” Only describe personal execution, tuning
 and certification milestones once you have actually completed them.
 

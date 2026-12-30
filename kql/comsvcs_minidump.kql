@@ -1,0 +1,19 @@
+// Rundll32 Comsvcs Minidump Invocation
+// Experimental hunting query for Microsoft Defender XDR DeviceProcessEvents.
+// ATT&CK: T1003.001 - https://attack.mitre.org/techniques/T1003/001/
+// False-positive context: Approved diagnostic memory dumps and authorised security exercises.
+// Coverage limit: LSASS is only a hypothesis. Resolve target PID from same host/time and corroborate memory-access/file events.
+// Uses case-insensitive executable equality and substring matching, not term matching.
+// Requires Defender for Endpoint process telemetry; verify ActionType in your tenant.
+// No automated response or completed tenant validation is claimed.
+let lookback = 1d;
+DeviceProcessEvents
+| where Timestamp >= ago(lookback)
+| where ActionType == "ProcessCreated"
+| where FileName =~ "rundll32.exe"
+| where ProcessCommandLine contains "comsvcs.dll" and ProcessCommandLine contains "minidump"
+| extend DetectionName = "Rundll32 Comsvcs Minidump Invocation", AttackTechnique = "T1003.001", Severity = "High"
+| project Timestamp, DeviceId, DeviceName, ReportId, AccountDomain, AccountName,
+          FileName, FolderPath, ProcessId, ProcessCommandLine,
+          InitiatingProcessFileName, InitiatingProcessCommandLine,
+          DetectionName, AttackTechnique, Severity
